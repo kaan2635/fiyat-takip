@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:48:17+00:00",
+  "generated_at": "2026-12-23T13:14:16+00:00",
   "products": [
     {
       "id": "besafe-izi-turn-b-i-size",
@@ -13,9 +13,9 @@
       "lowest": 38647.58,
       "highest": 88698.75,
       "change_percent": 0.0,
-      "points": 202,
+      "points": 203,
       "note": "3 teklif | Besafe iZi Turn B i-Size 0-18 KG Oto Koltuğu",
-      "scanned_at": "2026-12-22T22:47:57+00:00",
+      "scanned_at": "2026-12-23T13:13:56+00:00",
       "offers": [
         {
           "site": "n11.com",
@@ -94,9 +94,9 @@
       "lowest": 19999.0,
       "highest": 57274.4,
       "change_percent": 0.0,
-      "points": 171,
+      "points": 172,
       "note": "45 teklif | Maxi-Cosi Mica Slide Pro i-Size 27 cm Araç Dışına Çıkabilen 360 Dönebilir 0-18 kg Bebek Oto Koltuğu Authentic Truffle",
-      "scanned_at": "2026-12-22T22:48:04+00:00",
+      "scanned_at": "2026-12-23T13:14:02+00:00",
       "offers": [
         {
           "site": "hepsiburada.com",
@@ -332,30 +332,6 @@
         },
         {
           "site": "hepsiburada.com",
-          "title": "Tr Maxi-Cosi Mica Slide Pro, 360° Oto Koltuğu 0-4 Yaş, Authentic Black",
-          "price": 60846.41,
-          "url": "https://www.hepsiburada.com/tr-maxi-cosi-mica-slide-pro-360-oto-koltugu-0-4-yas-authentic-black-pm-HBC0000TS5H5Z",
-          "image": "https://productimages.hepsiburada.net/s/777/222-222/110003439212369.jpg",
-          "key": "hepsiburada:HBC0000TS5H5Z"
-        },
-        {
-          "site": "hepsiburada.com",
-          "title": "Tr Maxi-Cosi Mica Slide Pro, 360° Dönebilen Oto Koltuğu, 0-4 Yaş, Authentic Truffle",
-          "price": 60846.41,
-          "url": "https://www.hepsiburada.com/tr-maxi-cosi-mica-slide-pro-360-donebilen-oto-koltugu-0-4-yas-authentic-truffle-pm-HBC0000TS4306",
-          "image": "https://productimages.hepsiburada.net/s/777/222-222/110003439101122.jpg",
-          "key": "hepsiburada:HBC0000TS4306"
-        },
-        {
-          "site": "hepsiburada.com",
-          "title": "Tr Maxi-Cosi Mica Slide Pro, 360° Oto Koltuğu 0-4 Yaş, Authentic Green",
-          "price": 60846.41,
-          "url": "https://www.hepsiburada.com/tr-maxi-cosi-mica-slide-pro-360-oto-koltugu-0-4-yas-authentic-green-pm-HBC0000TS4CXL",
-          "image": "https://productimages.hepsiburada.net/s/777/222-222/110003439123628.jpg",
-          "key": "hepsiburada:HBC0000TS4CXL"
-        },
-        {
-          "site": "hepsiburada.com",
           "title": "Tr Maxi-Cosi Mica Slide Pro, 360° Oto Koltuğu 0-4 Yaş, Authentic Green",
           "price": 62599.28,
           "url": "https://www.hepsiburada.com/tr-maxi-cosi-mica-slide-pro-360-oto-koltugu-0-4-yas-authentic-green-pm-HBC0000TA6DRQ",
@@ -369,14 +345,6 @@
           "url": "https://www.hepsiburada.com/tr-maxi-cosi-mica-slide-pro-360-oto-koltugu-0-4-yas-authentic-black-pm-HBC0000TB826J",
           "image": "https://productimages.hepsiburada.net/s/777/222-222/110003398826270.jpg",
           "key": "hepsiburada:HBC0000TB826J"
-        },
-        {
-          "site": "hepsiburada.com",
-          "title": "Tr Maxi-Cosi Mica Slide Pro, 360° Dönebilen Oto Koltuğu, 0-4 Yaş, Authentic Truffle",
-          "price": 62599.28,
-          "url": "https://www.hepsiburada.com/tr-maxi-cosi-mica-slide-pro-360-donebilen-oto-koltugu-0-4-yas-authentic-truffle-pm-HBC0000TB82XJ",
-          "image": "https://productimages.hepsiburada.net/s/777/222-222/110003398819822.jpg",
-          "key": "hepsiburada:HBC0000TB82XJ"
         },
         {
           "site": "hepsiburada.com",
@@ -412,11 +380,43 @@
         },
         {
           "site": "hepsiburada.com",
+          "title": "Tr Maxi-Cosi Mica Slide Pro, 360° Oto Koltuğu 0-4 Yaş, Authentic Black",
+          "price": 64588.93,
+          "url": "https://www.hepsiburada.com/tr-maxi-cosi-mica-slide-pro-360-oto-koltugu-0-4-yas-authentic-black-pm-HBC0000VGWCU2",
+          "image": "https://productimages.hepsiburada.net/s/777/222-222/110003616375093.jpg",
+          "key": "hepsiburada:HBC0000VGWCU2"
+        },
+        {
+          "site": "hepsiburada.com",
+          "title": "İncila Tr Maxi-Cosi Mica Slide Pro, 360° Oto Koltuğu 0-4 Yaş, Authentic Black",
+          "price": 64592.93,
+          "url": "https://www.hepsiburada.com/tr-maxi-cosi-mica-slide-pro-360-oto-koltugu-0-4-yas-authentic-black-pm-HBC0000UG1F7Q",
+          "image": "https://productimages.hepsiburada.net/s/777/222-222/110003505291923.jpg",
+          "key": "hepsiburada:HBC0000UG1F7Q"
+        },
+        {
+          "site": "hepsiburada.com",
           "title": "Prime Maxi-Cosi Mica Slide Pro, 360° Oto Koltuğu 0-4 Yaş, Authentic Black",
           "price": 65103.17,
           "url": "https://www.hepsiburada.com/maxi-cosi-mica-slide-pro-360-oto-koltugu-0-4-yas-authentic-black-pm-HBC0000UNX7Z6",
           "image": "https://productimages.hepsiburada.net/s/777/222-222/110003520988053.jpg",
           "key": "hepsiburada:HBC0000UNX7Z6"
+        },
+        {
+          "site": "hepsiburada.com",
+          "title": "Alden Maxi-Cosi Mica 360 Pro I-Size Slidetech Kızaklı Isofix'li Dönebilir Yatabilir 0-18 kg Bebek Oto Koltuğu Authentic",
+          "price": 65995.57,
+          "url": "https://www.hepsiburada.com/maxi-cosi-mica-360-pro-i-size-slidetech-kizakli-isofix-li-donebilir-yatabilir-0-18-kg-bebek-oto-koltugu-authentic-pm-HBC0000VAEK7W",
+          "image": "https://productimages.hepsiburada.net/s/777/222-222/110003597319643.jpg",
+          "key": "hepsiburada:HBC0000VAEK7W"
+        },
+        {
+          "site": "hepsiburada.com",
+          "title": "Alden Maxi-Cosi Mica 360 Pro I-Size Slidetech Kızaklı Isofix'li Dönebilir Yatabilir 0-18 kg Bebek Oto Koltuğu Authentic",
+          "price": 65995.57,
+          "url": "https://www.hepsiburada.com/maxi-cosi-mica-360-pro-i-size-slidetech-kizakli-isofix-li-donebilir-yatabilir-0-18-kg-bebek-oto-koltugu-authentic-pm-HBC0000VAF1JR",
+          "image": "https://productimages.hepsiburada.net/s/777/222-222/110003597345937.jpg",
+          "key": "hepsiburada:HBC0000VAF1JR"
         }
       ],
       "rejected": [
@@ -470,20 +470,8 @@
         },
         {
           "site": "amazon.com.tr",
-          "title": "Maxi-Cosi Spinel 360 S i-Size Dönebilen Yatabilen Isofix'li 0-36 kg Oto Koltuğu Authentic Graphite",
-          "price": 21340.0,
-          "url": "https://www.amazon.com.tr/dp/B0DJRFTM5M",
-          "currency": "TRY",
-          "image": "https://m.media-amazon.com/images/I/51UIT0QmV-L._AC_UL320_.jpg",
-          "key": "amazon:B0DJRFTM5M",
-          "code": "tokens",
-          "reason": "baslik sorguyla ortusmuyor (2/3, eksik: mica)",
-          "near": true
-        },
-        {
-          "site": "amazon.com.tr",
           "title": "Maxi-Cosi Maxi Cosi Spinel 360 S i-Size Dönebilen Yatabilen Isofix'li 0-36 kg Oto Koltuğu Authentic Black",
-          "price": 22559.2,
+          "price": 21340.0,
           "url": "https://www.amazon.com.tr/dp/B0DJRG537Q",
           "currency": "TRY",
           "image": "https://m.media-amazon.com/images/I/41xb0hFZ8hL._AC_UL320_.jpg",
@@ -494,24 +482,12 @@
         },
         {
           "site": "amazon.com.tr",
-          "title": "Maxi-Cosi Spinel 360 Plus Derece Dönebilen Yatabilen İsofixli Oto Koltuğu 0-36 Kg Authentic Truffle Gri",
-          "price": 24479.2,
-          "url": "https://www.amazon.com.tr/dp/B0GNSHVQ7B",
+          "title": "Maxi-Cosi Spinel 360 S i-Size Dönebilen Yatabilen Isofix'li 0-36 kg Oto Koltuğu Authentic Graphite",
+          "price": 21340.0,
+          "url": "https://www.amazon.com.tr/dp/B0DJRFTM5M",
           "currency": "TRY",
-          "image": "https://m.media-amazon.com/images/I/51HZ1t+04ML._AC_UL320_.jpg",
-          "key": "amazon:B0GNSHVQ7B",
-          "code": "tokens",
-          "reason": "baslik sorguyla ortusmuyor (2/3, eksik: mica)",
-          "near": true
-        },
-        {
-          "site": "amazon.com.tr",
-          "title": "Maxi-Cosi Spinel 360 Plus i-Size Dijital Göstergeli Dönebilen Yatabilen Isofix'li 0-36 kg Oto Koltuğu Authentic Graphite",
-          "price": 24479.2,
-          "url": "https://www.amazon.com.tr/dp/B0DJRDQWDB",
-          "currency": "TRY",
-          "image": "https://m.media-amazon.com/images/I/41unm6w+XxL._AC_UL320_.jpg",
-          "key": "amazon:B0DJRDQWDB",
+          "image": "https://m.media-amazon.com/images/I/51UIT0QmV-L._AC_UL320_.jpg",
+          "key": "amazon:B0DJRFTM5M",
           "code": "tokens",
           "reason": "baslik sorguyla ortusmuyor (2/3, eksik: mica)",
           "near": true
@@ -566,36 +542,12 @@
         },
         {
           "site": "amazon.com.tr",
-          "title": "Maxi-Cosi Emerald 360 Plus Büyüyen ve Dönebilen Oto Koltuğu",
-          "price": 25592.0,
-          "url": "https://www.amazon.com.tr/dp/B0GNTPP6DB",
-          "currency": "TRY",
-          "image": "https://m.media-amazon.com/images/I/51GKF2tB5jL._AC_UL320_.jpg",
-          "key": "amazon:B0GNTPP6DB",
-          "code": "tokens",
-          "reason": "baslik sorguyla ortusmuyor (2/3, eksik: mica)",
-          "near": true
-        },
-        {
-          "site": "amazon.com.tr",
           "title": "Maxi-Cosi Titan Pro i-Size ADAC'lı İsofixli Çocuk Oto Koltuğu, Authentic Grey, 9-36k g",
           "price": 25599.2,
           "url": "https://www.amazon.com.tr/dp/B0B4PNPZ1X",
           "currency": "TRY",
           "image": "https://m.media-amazon.com/images/I/61TI2NssMfL._AC_UL320_.jpg",
           "key": "amazon:B0B4PNPZ1X",
-          "code": "tokens",
-          "reason": "baslik sorguyla ortusmuyor (2/3, eksik: mica)",
-          "near": true
-        },
-        {
-          "site": "amazon.com.tr",
-          "title": "Maxi-Cosi Spinel 360 Smart Android Auto/CarPlay Destekli Dönebilen 0-36 Kg Akıllı Oto Koltuğu Black",
-          "price": 26799.2,
-          "url": "https://www.amazon.com.tr/dp/B0HDZLLR1S",
-          "currency": "TRY",
-          "image": "https://m.media-amazon.com/images/I/51gvi4EF6aL._AC_UL320_.jpg",
-          "key": "amazon:B0HDZLLR1S",
           "code": "tokens",
           "reason": "baslik sorguyla ortusmuyor (2/3, eksik: mica)",
           "near": true
@@ -629,7 +581,7 @@
         },
         "amazon": {
           "ok": true,
-          "found": 20,
+          "found": 16,
           "kept": 3
         },
         "n11": {
@@ -644,7 +596,7 @@
         },
         "teknosa": {
           "ok": true,
-          "found": 22,
+          "found": 20,
           "kept": 0
         },
         "mediamarkt": {
@@ -666,9 +618,9 @@
       "lowest": 585.0,
       "highest": 1695.0,
       "change_percent": 0.0,
-      "points": 131,
-      "note": "16 teklif | Pamuklu Mama Sandalyesi Minderi, Doğa Hayvanları Desenli, İkea Antilop ve Benzer Modellere Uyumlu",
-      "scanned_at": "2026-12-22T22:48:11+00:00",
+      "points": 132,
+      "note": "17 teklif | Pamuklu Mama Sandalyesi Minderi, Doğa Hayvanları Desenli, İkea Antilop ve Benzer Modellere Uyumlu",
+      "scanned_at": "2026-12-23T13:14:09+00:00",
       "offers": [
         {
           "site": "amazon.com.tr",
@@ -712,6 +664,14 @@
         },
         {
           "site": "n11.com",
+          "title": "Ikea Antilop Destek Minderi Kılıfı, Sarı-beyaz",
+          "price": 1087.02,
+          "url": "https://www.n11.com/urun/antilop-destek-minderi-kilifi-sari-beyaz-152607301",
+          "image": "https://n11scdn.akamaized.net/a1/640/01/25/12/85/IMG-4099994194571490302.jpg",
+          "key": "n11:152607301"
+        },
+        {
+          "site": "n11.com",
           "title": "Ikea Antılop Destek Minderi Kılıfı, Mavi-beyaz",
           "price": 1087.02,
           "url": "https://www.n11.com/urun/antilop-destek-minderi-kilifi-mavi-beyaz-152598088",
@@ -752,6 +712,14 @@
         },
         {
           "site": "hepsiburada.com",
+          "title": "IKEA  Beyaz Antilop Tepsili Mama Sandalyesi 0 - 3 Yaş İçin Kemerli ve Portatif Tasarım",
+          "price": 1635.85,
+          "url": "https://www.hepsiburada.com/ikea-unisex-beyaz-antilop-tepsili-mama-sandalyesi-pm-HBC00005L52NQ",
+          "image": "https://productimages.hepsiburada.net/s/530/222-222/110000588049682.jpg",
+          "key": "hepsiburada:HBC00005L52NQ"
+        },
+        {
+          "site": "hepsiburada.com",
           "title": "IKEA Antılop Mama Sandalyesi Beyaz 90 cm",
           "price": 1646.45,
           "url": "https://www.hepsiburada.com/antilop-mama-sandalyesi-beyaz-90-cm-pm-HBC0000ARG8X7",
@@ -760,27 +728,19 @@
         },
         {
           "site": "hepsiburada.com",
-          "title": "IKEA Antilop Beyaz Tepsili Kemerli Mama Sandalyesi 0 - 4 Yaş İçin Portatif Kullanım",
-          "price": 1652.84,
-          "url": "https://www.hepsiburada.com/ikea-antilop-siyah-tepsili-kemerli-mama-sandalyesi-0-4-yas-icin-portatif-kullanim-pm-HB000007RFQG",
-          "image": "https://productimages.hepsiburada.net/s/777/222-222/110001361871627.jpg",
-          "key": "hepsiburada:HB000007RFQG"
-        },
-        {
-          "site": "hepsiburada.com",
-          "title": "IKEA  Beyaz Antilop Tepsili Mama Sandalyesi 0 - 3 Yaş İçin Kemerli ve Portatif Tasarım",
-          "price": 1661.25,
-          "url": "https://www.hepsiburada.com/ikea-unisex-beyaz-antilop-tepsili-mama-sandalyesi-pm-HBC00005L52NQ",
-          "image": "https://productimages.hepsiburada.net/s/530/222-222/110000588049682.jpg",
-          "key": "hepsiburada:HBC00005L52NQ"
-        },
-        {
-          "site": "hepsiburada.com",
           "title": "IKEA Elite Unisex Beyaz Antilop Tepsili Mama Sandalyesi 1 Adet",
           "price": 1678.75,
           "url": "https://www.hepsiburada.com/ikea-elite-unisex-beyaz-antilop-tepsili-mama-sandalyesi-1-adet-pm-HBC00008YYQGE",
           "image": "https://productimages.hepsiburada.net/s/777/222-222/110001054921140.jpg",
           "key": "hepsiburada:HBC00008YYQGE"
+        },
+        {
+          "site": "hepsiburada.com",
+          "title": "IKEA Antilop Beyaz Tepsili Kemerli Mama Sandalyesi 0 - 4 Yaş İçin Portatif Kullanım",
+          "price": 1687.25,
+          "url": "https://www.hepsiburada.com/ikea-antilop-siyah-tepsili-kemerli-mama-sandalyesi-0-4-yas-icin-portatif-kullanim-pm-HB000007RFQG",
+          "image": "https://productimages.hepsiburada.net/s/777/222-222/110001361871627.jpg",
+          "key": "hepsiburada:HB000007RFQG"
         },
         {
           "site": "n11.com",
@@ -803,7 +763,7 @@
         {
           "site": "hepsiburada.com",
           "title": "IKEA Antilop Mama Sandalyesi Tepsisi Yükseltilmiş Kenarlarla Beyaz Renkli Kolay Temizlenebilir",
-          "price": 410.84,
+          "price": 453.0,
           "url": "https://www.hepsiburada.com/ikea-antilop-mama-sandalyesi-tepsisi-yukseltilmis-kenarlarla-beyaz-renkli-kolay-temizlenebilir-pm-HB000007RFQQ",
           "currency": "TRY",
           "image": "https://productimages.hepsiburada.net/s/6/222-222/9715963920434.jpg",
@@ -1001,7 +961,7 @@
           "image": "https://n11scdn.akamaized.net/a1/640/04/76/46/23/IMG-3911909693627040451.jpg",
           "key": "n11:144307064",
           "code": "outlier",
-          "reason": "diger tekliflerden cok ucuz (medyan 1103); aksesuar ya da yanlis urun olabilir",
+          "reason": "diger tekliflerden cok ucuz (medyan 1095); aksesuar ya da yanlis urun olabilir",
           "near": true
         }
       ],
@@ -1019,13 +979,13 @@
         },
         "amazon": {
           "ok": true,
-          "found": 26,
+          "found": 25,
           "kept": 1
         },
         "n11": {
           "ok": true,
-          "found": 12,
-          "kept": 10
+          "found": 13,
+          "kept": 11
         },
         "pazarama": {
           "ok": true,
@@ -1056,9 +1016,9 @@
       "lowest": 19935.11,
       "highest": 26970.0,
       "change_percent": 0.0,
-      "points": 131,
+      "points": 132,
       "note": "4 teklif | Uğur UED 6204 DTK NF R65 205 LT 6 Çekmeceli Dikey Derin Dondurucu",
-      "scanned_at": "2026-12-22T22:48:17+00:00",
+      "scanned_at": "2026-12-23T13:14:16+00:00",
       "offers": [
         {
           "site": "n11.com",
@@ -1071,7 +1031,7 @@
         {
           "site": "hepsiburada.com",
           "title": "Uğur Ued 6204 Dtk Nf R65 6 Çekmeceli No-Frost Derin Dondurucu",
-          "price": 30117.53,
+          "price": 29496.55,
           "url": "https://www.hepsiburada.com/ugur-ued-6204-dtk-nf-r65-6-cekmeceli-no-frost-derin-dondurucu-p-HBCV000072849O",
           "image": "https://productimages.hepsiburada.net/s/777/222-222/110000781041577.jpg",
           "key": "hepsiburada:HBCV000072849O"
@@ -1097,7 +1057,7 @@
         {
           "site": "hepsiburada.com",
           "title": "Uğur Ued 3087 Dtk R65 3 Çekmeceli 87 Litre Derin Dondurucu",
-          "price": 10088.0,
+          "price": 9880.0,
           "url": "https://www.hepsiburada.com/ugur-ued-3087-dtk-r65-3-cekmeceli-87-litre-derin-dondurucu-pm-HBC00008XB1GG",
           "currency": "TRY",
           "image": "https://productimages.hepsiburada.net/s/777/222-222/110001088936877.jpg",
@@ -1108,12 +1068,24 @@
         },
         {
           "site": "teknosa.com",
-          "title": "Uğur UED 5175 DTK 175 L 5 Çekmeceli Derin Dondurucu",
-          "price": 24438.96,
-          "url": "https://www.teknosa.com/ugur-ued-5175-dtk-175-l-5-cekmeceli-derin-dondurucu-p-782190015",
+          "title": "Bosch GSV29VWE0N Çekmeceli 6 Çekmeceli Derin Dondurucu",
+          "price": 31999.0,
+          "url": "https://www.teknosa.com/bosch-gsv29vwe0n-cekmeceli-6-cekmeceli-derin-dondurucu-p-115080376",
           "currency": "TRY",
-          "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/300/300/productimage/782190015/782190015_0_MC/e910fad4e3aa44f4830309d639b5742a.jpg",
-          "key": "teknosa:782190015",
+          "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/300/300/productimage/115080376/115080376_0_MC/2a482ad6.png",
+          "key": "teknosa:115080376",
+          "code": "tokens",
+          "reason": "baslik sorguyla ortusmuyor (4/5, eksik: ugur)",
+          "near": true
+        },
+        {
+          "site": "hepsiburada.com",
+          "title": "Uğur Ued 7242 Dtk R65  7 Çekmeceli Dikey Derin Dondurucu 242 lt A Enerji Sınıfı No Frost Teknolojisi ile Geniş İç Hacim",
+          "price": 33249.05,
+          "url": "https://www.hepsiburada.com/ugur-ued-7242-dtk-r65-7-cekmeceli-dikey-derin-dondurucu-beyaz-pm-HBC000098LWKF",
+          "currency": "TRY",
+          "image": "https://productimages.hepsiburada.net/s/777/222-222/110001089953492.jpg",
+          "key": "hepsiburada:HBC000098LWKF",
           "code": "tokens",
           "reason": "baslik sorguyla ortusmuyor (4/5, eksik: 6)",
           "near": true
@@ -1126,18 +1098,6 @@
           "currency": "TRY",
           "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/300/300/productimage/782190016/782190016_0_MC/fde3fb104f2b49c9b3fd306ccd4fb723.jpg",
           "key": "teknosa:782190016",
-          "code": "tokens",
-          "reason": "baslik sorguyla ortusmuyor (4/5, eksik: 6)",
-          "near": true
-        },
-        {
-          "site": "hepsiburada.com",
-          "title": "Uğur Ued 7242 Dtk R65  7 Çekmeceli Dikey Derin Dondurucu 242 lt A Enerji Sınıfı No Frost Teknolojisi ile Geniş İç Hacim",
-          "price": 33949.03,
-          "url": "https://www.hepsiburada.com/ugur-ued-7242-dtk-r65-7-cekmeceli-dikey-derin-dondurucu-beyaz-pm-HBC000098LWKF",
-          "currency": "TRY",
-          "image": "https://productimages.hepsiburada.net/s/777/222-222/110001089953492.jpg",
-          "key": "hepsiburada:HBC000098LWKF",
           "code": "tokens",
           "reason": "baslik sorguyla ortusmuyor (4/5, eksik: 6)",
           "near": true
@@ -1156,6 +1116,18 @@
         },
         {
           "site": "amazon.com.tr",
+          "title": "ATA HOME 6'Lı Kırılmaz Saklama Kabı Derin Dondurucu Difrize Uygun Buzdolabı Düzenleyici Organizeri 1,5 Lt Şeffaf",
+          "price": 447.9,
+          "url": "https://www.amazon.com.tr/dp/B0GC5HVWZD",
+          "currency": "TRY",
+          "image": "https://m.media-amazon.com/images/I/710X2AB6UiL._AC_UL320_.jpg",
+          "key": "amazon:B0GC5HVWZD",
+          "code": "tokens",
+          "reason": "baslik sorguyla ortusmuyor (3/5, eksik: ugur, cekmeceli)",
+          "near": true
+        },
+        {
+          "site": "amazon.com.tr",
           "title": "Orret Home 6’lı Derin Dondurucu Saklama Kabı Seti, -20°C Deep Freeze No Frost Buzluk Kabı, 6 Farklı Boy Kapaklı Gıda Saklama Kabı, BPA İçermez, İstiflenebilir Dondurucu ve Buzdolabı Kabı (ASORTİ RENK)",
           "price": 599.0,
           "url": "https://www.amazon.com.tr/dp/B0HH3HHF9B",
@@ -1168,14 +1140,14 @@
         },
         {
           "site": "teknosa.com",
-          "title": "Uğur UED 3087 DTK R65 87 L Beyaz Dikey Derin Dondurucu",
-          "price": 16638.96,
-          "url": "https://www.teknosa.com/ugur-ued-3087-dtk-r65-87-l-beyaz-dikey-derin-dondurucu-p-782190195",
+          "title": "Regal CD 50001 5 Çekmeceli Dikey Derin Dondurucu",
+          "price": 18499.0,
+          "url": "https://www.teknosa.com/regal-cd-50001-5-cekmeceli-dikey-derin-dondurucu-p-782190171",
           "currency": "TRY",
-          "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/300/300/productimage/782190195/782190195_0_MC/3e4f350b2bdb4639ac0c31c24a18f971.jpg",
-          "key": "teknosa:782190195",
+          "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/300/300/productimage/782190171/782190171_0_MC/f1bc04d83ea34dceafa9b903d55960db.jpg",
+          "key": "teknosa:782190171",
           "code": "tokens",
-          "reason": "baslik sorguyla ortusmuyor (3/5, eksik: 6, cekmeceli)",
+          "reason": "baslik sorguyla ortusmuyor (3/5, eksik: ugur, 6)",
           "near": true
         },
         {
@@ -1193,7 +1165,7 @@
         {
           "site": "hepsiburada.com",
           "title": "Uğur Ued 6204 Dtk Nfı Dikey Derin Dondurucu",
-          "price": 26761.1,
+          "price": 26209.32,
           "url": "https://www.hepsiburada.com/ugur-ued-6204-dtk-nfi-dikey-derin-dondurucu-p-HBCV000065X5NT",
           "currency": "TRY",
           "image": "https://productimages.hepsiburada.net/s/777/222-222/110000698039323.jpg",
@@ -1227,25 +1199,13 @@
           "near": true
         },
         {
-          "site": "teknosa.com",
-          "title": "Uğur UED 280 D/S 227 L 3 Fonksiyonlu Derin Dondurucu",
-          "price": 36398.96,
-          "url": "https://www.teknosa.com/ugur-ued-280-ds-227-l-3-fonksiyonlu-derin-dondurucu-p-782190079",
+          "site": "hepsiburada.com",
+          "title": "Uğur Ued 7238 Dtk Nfı Dgt D/s R66 Inox Dikey Derin Dondurucu",
+          "price": 37240.0,
+          "url": "https://www.hepsiburada.com/ued-7238-dtk-nfi-dgt-d-s-r66-inox-dikey-derin-dondurucu-pm-HBC0000A2HVY2",
           "currency": "TRY",
-          "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/300/300/productimage/782190079/782190079_0_MC/a6458f57b4be497e9e6677a7dd024c57.jpg",
-          "key": "teknosa:782190079",
-          "code": "tokens",
-          "reason": "baslik sorguyla ortusmuyor (3/5, eksik: 6, cekmeceli)",
-          "near": true
-        },
-        {
-          "site": "teknosa.com",
-          "title": "Uğur UDD 365 T D/S R63 249 L Beyaz Yatay Derin Dondurucu",
-          "price": 36398.96,
-          "url": "https://www.teknosa.com/ugur-udd-365-t-ds-r63-249-l-beyaz-yatay-derin-dondurucu-p-782190197",
-          "currency": "TRY",
-          "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/300/300/productimage/782190197/782190197_0_MC/c8b455e4cd114981854f834a267b7b4a.jpg",
-          "key": "teknosa:782190197",
+          "image": "https://productimages.hepsiburada.net/s/777/222-222/110001203685854.jpg",
+          "key": "hepsiburada:HBC0000A2HVY2",
           "code": "tokens",
           "reason": "baslik sorguyla ortusmuyor (3/5, eksik: 6, cekmeceli)",
           "near": true
@@ -1263,42 +1223,6 @@
           "near": true
         },
         {
-          "site": "hepsiburada.com",
-          "title": "Uğur Ued 7238 Dtk Nfı Dgt D/s R66 Inox Dikey Derin Dondurucu",
-          "price": 38024.0,
-          "url": "https://www.hepsiburada.com/ued-7238-dtk-nfi-dgt-d-s-r66-inox-dikey-derin-dondurucu-pm-HBC0000A2HVY2",
-          "currency": "TRY",
-          "image": "https://productimages.hepsiburada.net/s/777/222-222/110001203685854.jpg",
-          "key": "hepsiburada:HBC0000A2HVY2",
-          "code": "tokens",
-          "reason": "baslik sorguyla ortusmuyor (3/5, eksik: 6, cekmeceli)",
-          "near": true
-        },
-        {
-          "site": "teknosa.com",
-          "title": "Uğur UED 380 D/S 323 L Sandık Tipi Derin Dondurucu",
-          "price": 40558.96,
-          "url": "https://www.teknosa.com/ugur-ued-380-ds-323-l-sandik-tipi-derin-dondurucu-p-782190036",
-          "currency": "TRY",
-          "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/300/300/productimage/782190036/782190036_0_MC/ef400323468a43a5a3468e5bc5631403.jpg",
-          "key": "teknosa:782190036",
-          "code": "tokens",
-          "reason": "baslik sorguyla ortusmuyor (3/5, eksik: 6, cekmeceli)",
-          "near": true
-        },
-        {
-          "site": "teknosa.com",
-          "title": "Uğur UED 7238 DTK NFI DGT D/S R65 238 L Inox Dikey Derin Dondurucu",
-          "price": 42118.96,
-          "url": "https://www.teknosa.com/ugur-ued-7238-dtk-nfi-dgt-ds-r65-238-l-inox-dikey-derin-dondurucu-p-782190198",
-          "currency": "TRY",
-          "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/300/300/productimage/782190198/782190198_0_MC/46f105cb51e043c1bf88ee03b0d3956d.jpg",
-          "key": "teknosa:782190198",
-          "code": "tokens",
-          "reason": "baslik sorguyla ortusmuyor (3/5, eksik: 6, cekmeceli)",
-          "near": true
-        },
-        {
           "site": "mediamarkt.com.tr",
           "title": "ARCELIK 2053 NFB 3+2 Çekmeceli E Enerji Sınıfı Bölmeli Derin Dondurucu Beyaz",
           "price": 44000.0,
@@ -1308,6 +1232,18 @@
           "key": "mediamarkt:174501369",
           "code": "tokens",
           "reason": "baslik sorguyla ortusmuyor (3/5, eksik: ugur, 6)",
+          "near": true
+        },
+        {
+          "site": "hepsiburada.com",
+          "title": "Uğur Ued 0460 Dtk Nf D/s Dgt R65 Dikey Raflı Derin Dondurucu",
+          "price": 44986.34,
+          "url": "https://www.hepsiburada.com/ugur-ued-0460-dtk-nf-d-s-dgt-r65-dikey-rafli-derin-dondurucu-pm-HBC000098PC42",
+          "currency": "TRY",
+          "image": "https://productimages.hepsiburada.net/s/777/222-222/110001090203685.jpg",
+          "key": "hepsiburada:HBC000098PC42",
+          "code": "tokens",
+          "reason": "baslik sorguyla ortusmuyor (3/5, eksik: 6, cekmeceli)",
           "near": true
         },
         {
@@ -1323,39 +1259,27 @@
           "near": true
         },
         {
-          "site": "teknosa.com",
-          "title": "Uğur UED 8274 DTK NF D/S DGT R65 274 L Beyaz Dikey Derin Dondurucu",
-          "price": 45238.96,
-          "url": "https://www.teknosa.com/ugur-ued-8274-dtk-nf-ds-dgt-r65-274-l-beyaz-dikey-derin-dondurucu-p-782190189",
+          "site": "mediamarkt.com.tr",
+          "title": "ARCELIK 2071 MNFB 7 Çekmeceli Dikey E Enerji Sınıfı 260 l Bölmeli Derin Dondurucu Beyaz",
+          "price": 48740.0,
+          "url": "https://www.mediamarkt.com.tr/tr/product/_arcelik-2071-mnfb-7-cekmeceli-dikey-e-enerji-sinifi-260-l-bolmeli-derin-dondurucu-beyaz-174349021.html",
           "currency": "TRY",
-          "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/300/300/productimage/782190189/782190189_0_MC/159f0ad5c308491493aab841854d732e.jpg",
-          "key": "teknosa:782190189",
+          "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_181851800",
+          "key": "mediamarkt:174349021",
           "code": "tokens",
-          "reason": "baslik sorguyla ortusmuyor (3/5, eksik: 6, cekmeceli)",
-          "near": true
-        },
-        {
-          "site": "hepsiburada.com",
-          "title": "Uğur Ued 0460 Dtk Nf D/s Dgt R65 Dikey Raflı Derin Dondurucu",
-          "price": 45933.42,
-          "url": "https://www.hepsiburada.com/ugur-ued-0460-dtk-nf-d-s-dgt-r65-dikey-rafli-derin-dondurucu-pm-HBC000098PC42",
-          "currency": "TRY",
-          "image": "https://productimages.hepsiburada.net/s/777/222-222/110001090203685.jpg",
-          "key": "hepsiburada:HBC000098PC42",
-          "code": "tokens",
-          "reason": "baslik sorguyla ortusmuyor (3/5, eksik: 6, cekmeceli)",
+          "reason": "baslik sorguyla ortusmuyor (3/5, eksik: ugur, 6)",
           "near": true
         },
         {
           "site": "teknosa.com",
-          "title": "Uğur UDD 565 T D/S R63 416 L Beyaz Yatay Derin Dondurucu",
-          "price": 48878.96,
-          "url": "https://www.teknosa.com/ugur-udd-565-t-ds-r63-416-l-beyaz-yatay-derin-dondurucu-p-782190194",
+          "title": "Teka RSF 73360 FI 8 Çekmeceli Dikey Tek Kapılı 220 L No Frost Ankastre Derin Dondurucu",
+          "price": 52499.0,
+          "url": "https://www.teknosa.com/teka-rsf-73360-fi-8-cekmeceli-dikey-tek-kapili-220-l-no-frost-ankastre-derin-dondurucu-p-782190177",
           "currency": "TRY",
-          "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/300/300/productimage/782190194/782190194_0_MC/81fac7ee0b6f4621867eedb5483fd820.jpg",
-          "key": "teknosa:782190194",
+          "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/300/300/productimage/782190177/782190177_0_MC/5612770530c64e25a4228fbf42ed8909.jpg",
+          "key": "teknosa:782190177",
           "code": "tokens",
-          "reason": "baslik sorguyla ortusmuyor (3/5, eksik: 6, cekmeceli)",
+          "reason": "baslik sorguyla ortusmuyor (3/5, eksik: ugur, 6)",
           "near": true
         },
         {
@@ -1371,6 +1295,18 @@
           "near": true
         },
         {
+          "site": "hepsiburada.com",
+          "title": "Uğur Udd 600 Bk Krom Sandık Tipi Derin Dondurucu",
+          "price": 57514.9,
+          "url": "https://www.hepsiburada.com/ugur-udd-600-bk-krom-sandik-tipi-derin-dondurucu-pm-HBC0000DZHCWH",
+          "currency": "TRY",
+          "image": "https://productimages.hepsiburada.net/s/777/222-222/110001647699874.jpg",
+          "key": "hepsiburada:HBC0000DZHCWH",
+          "code": "tokens",
+          "reason": "baslik sorguyla ortusmuyor (3/5, eksik: 6, cekmeceli)",
+          "near": true
+        },
+        {
           "site": "mediamarkt.com.tr",
           "title": "ARCELIK 2682 NFB 8 Çekmeceli Dikey E Enerji Sınıfı Bölmeli Derin Dondurucu Beyaz",
           "price": 58187.84,
@@ -1380,18 +1316,6 @@
           "key": "mediamarkt:171657140",
           "code": "tokens",
           "reason": "baslik sorguyla ortusmuyor (3/5, eksik: ugur, 6)",
-          "near": true
-        },
-        {
-          "site": "hepsiburada.com",
-          "title": "Uğur Udd 600 Bk Krom Sandık Tipi Derin Dondurucu",
-          "price": 58869.3,
-          "url": "https://www.hepsiburada.com/ugur-udd-600-bk-krom-sandik-tipi-derin-dondurucu-pm-HBC0000DZHCWH",
-          "currency": "TRY",
-          "image": "https://productimages.hepsiburada.net/s/777/222-222/110001647699874.jpg",
-          "key": "hepsiburada:HBC0000DZHCWH",
-          "code": "tokens",
-          "reason": "baslik sorguyla ortusmuyor (3/5, eksik: 6, cekmeceli)",
           "near": true
         }
       ],
@@ -1409,7 +1333,7 @@
         },
         "amazon": {
           "ok": true,
-          "found": 4,
+          "found": 5,
           "kept": 0
         },
         "n11": {
@@ -1424,7 +1348,7 @@
         },
         "teknosa": {
           "ok": true,
-          "found": 12,
+          "found": 20,
           "kept": 0
         },
         "mediamarkt": {
