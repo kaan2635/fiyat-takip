@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:23:38+00:00",
+  "generated_at": "2026-12-24T22:33:14+00:00",
   "products": [
     {
       "id": "besafe-izi-turn-b-i-size",
@@ -13,9 +13,9 @@
       "lowest": 38647.58,
       "highest": 88698.75,
       "change_percent": 0.0,
-      "points": 205,
+      "points": 206,
       "note": "3 teklif | Besafe iZi Turn B i-Size 0-18 KG Oto Koltuğu",
-      "scanned_at": "2026-12-24T13:23:05+00:00",
+      "scanned_at": "2026-12-24T22:32:53+00:00",
       "offers": [
         {
           "site": "n11.com",
@@ -46,10 +46,9 @@
       "warnings": [],
       "per_site": {
         "trendyol": {
-          "ok": false,
+          "ok": true,
           "found": 0,
-          "kept": 0,
-          "note": "trendyol: HTTP 403"
+          "kept": 0
         },
         "hepsiburada": {
           "ok": true,
@@ -57,10 +56,9 @@
           "kept": 2
         },
         "amazon": {
-          "ok": false,
-          "found": 0,
-          "kept": 0,
-          "note": "amazon: sayfa cok kucuk (2373 bayt) - muhtemelen engel sayfasi"
+          "ok": true,
+          "found": 3,
+          "kept": 0
         },
         "n11": {
           "ok": true,
@@ -96,9 +94,9 @@
       "lowest": 19999.0,
       "highest": 57274.4,
       "change_percent": 0.0,
-      "points": 174,
-      "note": "42 teklif | Maxi-Cosi Mica Slide Pro i-Size 27 cm Araç Dışına Çıkabilen 360 Dönebilir 0-18 kg Bebek Oto Koltuğu Authentic Truffle",
-      "scanned_at": "2026-12-24T13:23:16+00:00",
+      "points": 175,
+      "note": "45 teklif | Maxi-Cosi Mica Slide Pro i-Size 27 cm Araç Dışına Çıkabilen 360 Dönebilir 0-18 kg Bebek Oto Koltuğu Authentic Truffle",
+      "scanned_at": "2026-12-24T22:33:00+00:00",
       "offers": [
         {
           "site": "hepsiburada.com",
@@ -107,6 +105,30 @@
           "url": "https://www.hepsiburada.com/maxi-cosi-mica-slide-pro-i-size-27-cm-arac-disina-cikabilen-360-donebilir-0-18-kg-bebek-oto-koltugu-authentic-truffle-p-HBCV0000MVDKY5",
           "image": "https://productimages.hepsiburada.net/s/777/222-222/110002708658078.jpg",
           "key": "hepsiburada:HBCV0000MVDKY5"
+        },
+        {
+          "site": "amazon.com.tr",
+          "title": "Maxi-Cosi Mica Slide Pro, 360° Oto Koltuğu 0-4 Yaş, Authentic Black",
+          "price": 30399.2,
+          "url": "https://www.amazon.com.tr/dp/B0HPGQY3XX",
+          "image": "https://m.media-amazon.com/images/I/51JLJCN9ZRL._AC_UL320_.jpg",
+          "key": "amazon:B0HPGQY3XX"
+        },
+        {
+          "site": "amazon.com.tr",
+          "title": "Maxi-Cosi Mica Slide Pro, 360° Dönebilen Oto Koltuğu, 0-4 Yaş, Authentic Truffle",
+          "price": 30399.2,
+          "url": "https://www.amazon.com.tr/dp/B0HPGT6TLH",
+          "image": "https://m.media-amazon.com/images/I/51syk6HHr9L._AC_UL320_.jpg",
+          "key": "amazon:B0HPGT6TLH"
+        },
+        {
+          "site": "amazon.com.tr",
+          "title": "Maxi-Cosi Mica Slide Pro, 360° Oto Koltuğu 0-4 Yaş, Authentic Green",
+          "price": 30399.2,
+          "url": "https://www.amazon.com.tr/dp/B0HPGL8F8C",
+          "image": "https://m.media-amazon.com/images/I/515JG3HxcnL._AC_UL320_.jpg",
+          "key": "amazon:B0HPGL8F8C"
         },
         {
           "site": "n11.com",
@@ -174,22 +196,6 @@
         },
         {
           "site": "hepsiburada.com",
-          "title": "Ofc Prime Maxi-Cosi Mica 360 Pro I-Size Slidetech Kızaklı Isofix'li Dönebilir Yatabilir 0-18 kg Bebek Oto Koltuğu Authentic",
-          "price": 54490.83,
-          "url": "https://www.hepsiburada.com/maxi-cosi-mica-360-pro-i-size-slidetech-kizakli-isofix-li-donebilir-yatabilir-0-18-kg-bebek-oto-koltugu-authentic-pm-HBC0000UMYACJ",
-          "image": "https://productimages.hepsiburada.net/s/777/222-222/110003519358133.jpg",
-          "key": "hepsiburada:HBC0000UMYACJ"
-        },
-        {
-          "site": "hepsiburada.com",
-          "title": "Ofc Prime Maxi-Cosi Mica 360 Pro I-Size Slidetech Kızaklı Isofix'li Dönebilir Yatabilir 0-18 kg Bebek Oto Koltuğu Authentic",
-          "price": 54490.83,
-          "url": "https://www.hepsiburada.com/maxi-cosi-mica-360-pro-i-size-slidetech-kizakli-isofix-li-donebilir-yatabilir-0-18-kg-bebek-oto-koltugu-authentic-pm-HBC0000UN5FYW",
-          "image": "https://productimages.hepsiburada.net/s/777/222-222/110003519728855.jpg",
-          "key": "hepsiburada:HBC0000UN5FYW"
-        },
-        {
-          "site": "hepsiburada.com",
           "title": "Die Grup Tr Maxi-Cosi Mica Slide Pro, 360° Oto Koltuğu 0-4 Yaş, Authentic Green",
           "price": 54999.86,
           "url": "https://www.hepsiburada.com/tr-maxi-cosi-mica-slide-pro-360-oto-koltugu-0-4-yas-authentic-green-pm-HBC0000SBO0MH",
@@ -254,19 +260,19 @@
         },
         {
           "site": "hepsiburada.com",
-          "title": "Vionna Tr Maxi-Cosi Mica Slide Pro, 360° Oto Koltuğu 0-4 Yaş, Authentic Black",
-          "price": 58132.8,
-          "url": "https://www.hepsiburada.com/tr-maxi-cosi-mica-slide-pro-360-oto-koltugu-0-4-yas-authentic-black-pm-HBC0000S2KUGN",
-          "image": "https://productimages.hepsiburada.net/s/777/222-222/110003304542439.jpg",
-          "key": "hepsiburada:HBC0000S2KUGN"
-        },
-        {
-          "site": "hepsiburada.com",
           "title": "Vionna Tr Maxi-Cosi Mica Slide Pro, 360° Dönebilen Oto Koltuğu, 0-4 Yaş, Authentic Truffle",
           "price": 58132.8,
           "url": "https://www.hepsiburada.com/tr-maxi-cosi-mica-slide-pro-360-donebilen-oto-koltugu-0-4-yas-authentic-truffle-pm-HBC0000S2KDAB",
           "image": "https://productimages.hepsiburada.net/s/777/222-222/110003304510734.jpg",
           "key": "hepsiburada:HBC0000S2KDAB"
+        },
+        {
+          "site": "hepsiburada.com",
+          "title": "Vionna Tr Maxi-Cosi Mica Slide Pro, 360° Oto Koltuğu 0-4 Yaş, Authentic Black",
+          "price": 58132.8,
+          "url": "https://www.hepsiburada.com/tr-maxi-cosi-mica-slide-pro-360-oto-koltugu-0-4-yas-authentic-black-pm-HBC0000S2KUGN",
+          "image": "https://productimages.hepsiburada.net/s/777/222-222/110003304542439.jpg",
+          "key": "hepsiburada:HBC0000S2KUGN"
         },
         {
           "site": "hepsiburada.com",
@@ -283,14 +289,6 @@
           "url": "https://www.hepsiburada.com/maxi-cosi-mica-360-pro-i-size-slidetech-kizakli-isofix-li-donebilir-yatabilir-0-18-kg-bebek-oto-koltugu-authentic-pm-HBC0000UMY3PJ",
           "image": "https://productimages.hepsiburada.net/s/777/222-222/110003519348455.jpg",
           "key": "hepsiburada:HBC0000UMY3PJ"
-        },
-        {
-          "site": "hepsiburada.com",
-          "title": "Ofc Prime Maxi-Cosi Mica Slide Pro, 360° Oto Koltuğu 0-4 Yaş, Authentic Black",
-          "price": 59811.67,
-          "url": "https://www.hepsiburada.com/maxi-cosi-mica-slide-pro-360-oto-koltugu-0-4-yas-authentic-black-pm-HBC0000UO5FXN",
-          "image": "https://productimages.hepsiburada.net/s/777/222-222/110003521370230.jpg",
-          "key": "hepsiburada:HBC0000UO5FXN"
         },
         {
           "site": "hepsiburada.com",
@@ -318,14 +316,6 @@
         },
         {
           "site": "hepsiburada.com",
-          "title": "Store 36 Tr Maxi-Cosi Mica Slide Pro, 360° Dönebilen Oto Koltuğu, 0-4 Yaş, Authentic Truffle",
-          "price": 62827.43,
-          "url": "https://www.hepsiburada.com/tr-maxi-cosi-mica-slide-pro-360-donebilen-oto-koltugu-0-4-yas-authentic-truffle-pm-HBC0000TUO6AY",
-          "image": "https://productimages.hepsiburada.net/s/777/222-222/110003445599639.jpg",
-          "key": "hepsiburada:HBC0000TUO6AY"
-        },
-        {
-          "site": "hepsiburada.com",
           "title": "Store 36 Tr Maxi-Cosi Mica Slide Pro, 360° Oto Koltuğu 0-4 Yaş, Authentic Green",
           "price": 62827.43,
           "url": "https://www.hepsiburada.com/tr-maxi-cosi-mica-slide-pro-360-oto-koltugu-0-4-yas-authentic-green-pm-HBC0000TUNWM8",
@@ -334,19 +324,35 @@
         },
         {
           "site": "hepsiburada.com",
-          "title": "Maxi-Cosi Mica 360 Pro I-Size Slidetech Kızaklı Isofix'li Dönebilir Yatabilir 0-18 kg Bebek Oto Koltuğu Authentic",
-          "price": 64256.86,
-          "url": "https://www.hepsiburada.com/maxi-cosi-mica-360-pro-i-size-slidetech-kizakli-isofix-li-donebilir-yatabilir-0-18-kg-bebek-oto-koltugu-authentic-pm-HBC0000V9E1YG",
-          "image": "https://productimages.hepsiburada.net/s/777/222-222/110003594047625.jpg",
-          "key": "hepsiburada:HBC0000V9E1YG"
+          "title": "Store 36 Tr Maxi-Cosi Mica Slide Pro, 360° Dönebilen Oto Koltuğu, 0-4 Yaş, Authentic Truffle",
+          "price": 62827.43,
+          "url": "https://www.hepsiburada.com/tr-maxi-cosi-mica-slide-pro-360-donebilen-oto-koltugu-0-4-yas-authentic-truffle-pm-HBC0000TUO6AY",
+          "image": "https://productimages.hepsiburada.net/s/777/222-222/110003445599639.jpg",
+          "key": "hepsiburada:HBC0000TUO6AY"
         },
         {
           "site": "hepsiburada.com",
-          "title": "Maxi-Cosi Mica 360 Pro I-Size Slidetech Kızaklı Isofix'li Dönebilir Yatabilir 0-18 kg Bebek Oto Koltuğu Authentic",
-          "price": 64256.86,
-          "url": "https://www.hepsiburada.com/maxi-cosi-mica-360-pro-i-size-slidetech-kizakli-isofix-li-donebilir-yatabilir-0-18-kg-bebek-oto-koltugu-authentic-pm-HBC0000V9EQL7",
-          "image": "https://productimages.hepsiburada.net/s/777/222-222/110003594084612.jpg",
-          "key": "hepsiburada:HBC0000V9EQL7"
+          "title": "Store 36 Tr Maxi-Cosi Mica Slide Pro, 360° Oto Koltuğu 0-4 Yaş, Authentic Black",
+          "price": 62827.43,
+          "url": "https://www.hepsiburada.com/tr-maxi-cosi-mica-slide-pro-360-oto-koltugu-0-4-yas-authentic-black-pm-HBC0000TUO78M",
+          "image": "https://productimages.hepsiburada.net/s/777/222-222/110003445598784.jpg",
+          "key": "hepsiburada:HBC0000TUO78M"
+        },
+        {
+          "site": "hepsiburada.com",
+          "title": "Ofc Prime Maxi-Cosi Mica 360 Pro I-Size Slidetech Kızaklı Isofix'li Dönebilir Yatabilir 0-18 kg Bebek Oto Koltuğu Authentic",
+          "price": 64001.85,
+          "url": "https://www.hepsiburada.com/maxi-cosi-mica-360-pro-i-size-slidetech-kizakli-isofix-li-donebilir-yatabilir-0-18-kg-bebek-oto-koltugu-authentic-pm-HBC0000UMYACJ",
+          "image": "https://productimages.hepsiburada.net/s/777/222-222/110003519358133.jpg",
+          "key": "hepsiburada:HBC0000UMYACJ"
+        },
+        {
+          "site": "hepsiburada.com",
+          "title": "Ofc Prime Maxi-Cosi Mica 360 Pro I-Size Slidetech Kızaklı Isofix'li Dönebilir Yatabilir 0-18 kg Bebek Oto Koltuğu Authentic",
+          "price": 64001.85,
+          "url": "https://www.hepsiburada.com/maxi-cosi-mica-360-pro-i-size-slidetech-kizakli-isofix-li-donebilir-yatabilir-0-18-kg-bebek-oto-koltugu-authentic-pm-HBC0000UN5FYW",
+          "image": "https://productimages.hepsiburada.net/s/777/222-222/110003519728855.jpg",
+          "key": "hepsiburada:HBC0000UN5FYW"
         },
         {
           "site": "hepsiburada.com",
@@ -411,17 +417,154 @@
           "url": "https://www.hepsiburada.com/tr-maxi-cosi-mica-slide-pro-360-donebilen-oto-koltugu-0-4-yas-authentic-truffle-pm-HBC0000TEAI91",
           "image": "https://productimages.hepsiburada.net/s/777/222-222/110003406515556.jpg",
           "key": "hepsiburada:HBC0000TEAI91"
-        },
-        {
-          "site": "hepsiburada.com",
-          "title": "Bayinex Tr Maxi-Cosi Mica Slide Pro, 360° Oto Koltuğu 0-4 Yaş, Authentic Black",
-          "price": 68262.02,
-          "url": "https://www.hepsiburada.com/tr-maxi-cosi-mica-slide-pro-360-oto-koltugu-0-4-yas-authentic-black-pm-HBC0000TEAK2U",
-          "image": "https://productimages.hepsiburada.net/s/777/222-222/110003406517478.jpg",
-          "key": "hepsiburada:HBC0000TEAK2U"
         }
       ],
-      "rejected": [],
+      "rejected": [
+        {
+          "site": "amazon.com.tr",
+          "title": "Maxi-Cosi CabrioFix i-Size ADAC'lı Bebek Oto Koltuğu ve Ana Kucağı, Essential Graph, 0-13 kg",
+          "price": 11850.0,
+          "url": "https://www.amazon.com.tr/dp/B09LVKQMBQ",
+          "currency": "TRY",
+          "image": "https://m.media-amazon.com/images/I/716bchart+L._AC_UL320_.jpg",
+          "key": "amazon:B09LVKQMBQ",
+          "code": "tokens",
+          "reason": "baslik sorguyla ortusmuyor (2/3, eksik: mica)",
+          "near": true
+        },
+        {
+          "site": "amazon.com.tr",
+          "title": "Maxi-Cosi Lara2 Ultra Kompakt Otomatik Katlanan Kabin Boy Seyahat Sistem Olabilen Bebek Arabası Essential Graphite",
+          "price": 12799.2,
+          "url": "https://www.amazon.com.tr/dp/B0B4PMSKGV",
+          "currency": "TRY",
+          "image": "https://m.media-amazon.com/images/I/51UQA22Ti8L._AC_UL320_.jpg",
+          "key": "amazon:B0B4PMSKGV",
+          "code": "tokens",
+          "reason": "baslik sorguyla ortusmuyor (2/3, eksik: mica)",
+          "near": true
+        },
+        {
+          "site": "amazon.com.tr",
+          "title": "Maxi-Cosi Kore Pro ADAC'lı Isofixli Çocuk Oto Koltuğu, Authentic Graphite, 15-36 kg",
+          "price": 14505.6,
+          "url": "https://www.amazon.com.tr/dp/B0816D3P5H",
+          "currency": "TRY",
+          "image": "https://m.media-amazon.com/images/I/41CzT0cmv0L._AC_UL320_.jpg",
+          "key": "amazon:B0816D3P5H",
+          "code": "tokens",
+          "reason": "baslik sorguyla ortusmuyor (2/3, eksik: mica)",
+          "near": true
+        },
+        {
+          "site": "amazon.com.tr",
+          "title": "Maxi-Cosi Maxi Cosi Eva Otomatik Katlanan Kompakt Bebek Arabası Essential Black Champagne",
+          "price": 15252.0,
+          "url": "https://www.amazon.com.tr/dp/B09SNQLZ2D",
+          "currency": "TRY",
+          "image": "https://m.media-amazon.com/images/I/51KcA+6ZMNL._AC_UL320_.jpg",
+          "key": "amazon:B09SNQLZ2D",
+          "code": "tokens",
+          "reason": "baslik sorguyla ortusmuyor (2/3, eksik: mica)",
+          "near": true
+        },
+        {
+          "site": "amazon.com.tr",
+          "title": "Maxi-Cosi Maxi Cosi Spinel 360 S i-Size Dönebilen Yatabilen Isofix'li 0-36 kg Oto Koltuğu Authentic Black",
+          "price": 21340.0,
+          "url": "https://www.amazon.com.tr/dp/B0DJRG537Q",
+          "currency": "TRY",
+          "image": "https://m.media-amazon.com/images/I/41xb0hFZ8hL._AC_UL320_.jpg",
+          "key": "amazon:B0DJRG537Q",
+          "code": "tokens",
+          "reason": "baslik sorguyla ortusmuyor (2/3, eksik: mica)",
+          "near": true
+        },
+        {
+          "site": "amazon.com.tr",
+          "title": "Maxi-Cosi Spinel 360 S i-Size Dönebilen Yatabilen Isofix'li 0-36 kg Oto Koltuğu Authentic Graphite",
+          "price": 21340.0,
+          "url": "https://www.amazon.com.tr/dp/B0DJRFTM5M",
+          "currency": "TRY",
+          "image": "https://m.media-amazon.com/images/I/51UIT0QmV-L._AC_UL320_.jpg",
+          "key": "amazon:B0DJRFTM5M",
+          "code": "tokens",
+          "reason": "baslik sorguyla ortusmuyor (2/3, eksik: mica)",
+          "near": true
+        },
+        {
+          "site": "amazon.com.tr",
+          "title": "Maxi-Cosi Spinel 360 Plus i-Size Dijital Göstergeli Dönebilen Yatabilen Isofix'li 0-36 kg Oto Koltuğu Raven",
+          "price": 24479.2,
+          "url": "https://www.amazon.com.tr/dp/B0DSWHS2TD",
+          "currency": "TRY",
+          "image": "https://m.media-amazon.com/images/I/51nn53qeDfL._AC_UL320_.jpg",
+          "key": "amazon:B0DSWHS2TD",
+          "code": "tokens",
+          "reason": "baslik sorguyla ortusmuyor (2/3, eksik: mica)",
+          "near": true
+        },
+        {
+          "site": "amazon.com.tr",
+          "title": "Maxi-Cosi Spinel 360 Plus i-Size Dijital Göstergeli Dönebilen Yatabilen Isofix'li 0-36 kg Oto Koltuğu Authentic Black",
+          "price": 24479.2,
+          "url": "https://www.amazon.com.tr/dp/B0DJPQJT6C",
+          "currency": "TRY",
+          "image": "https://m.media-amazon.com/images/I/41+dOu6CZ9L._AC_UL320_.jpg",
+          "key": "amazon:B0DJPQJT6C",
+          "code": "tokens",
+          "reason": "baslik sorguyla ortusmuyor (2/3, eksik: mica)",
+          "near": true
+        },
+        {
+          "site": "amazon.com.tr",
+          "title": "Maxi-Cosi Emerald 360 S i-Size, araç koltuğu, 360 derece döndürülebilir, 0 – 12 yaş (40 – 150 cm), araba çocuk koltuğu, bebek oto koltuğu, FlexiSpin dönüş, 4 yatma pozisyonu, G-CELL yan darbe",
+          "price": 24532.0,
+          "url": "https://www.amazon.com.tr/dp/B0CWRZDY72",
+          "currency": "TRY",
+          "image": "https://m.media-amazon.com/images/I/61C6duGP2SL._AC_UL320_.jpg",
+          "key": "amazon:B0CWRZDY72",
+          "code": "tokens",
+          "reason": "baslik sorguyla ortusmuyor (2/3, eksik: mica)",
+          "near": true
+        },
+        {
+          "site": "amazon.com.tr",
+          "title": "Maxi-Cosi Emerald 360 S i-size İsofix'li 360 Dönebilir Yatabilir 0-36 kg Oto Koltuğu Tonal Graphitex",
+          "price": 24532.0,
+          "url": "https://www.amazon.com.tr/dp/B0CWS19269",
+          "currency": "TRY",
+          "image": "https://m.media-amazon.com/images/I/01RmK+J4pJL._AC_UL80_.gif",
+          "key": "amazon:B0CWS19269",
+          "code": "tokens",
+          "reason": "baslik sorguyla ortusmuyor (2/3, eksik: mica)",
+          "near": true
+        },
+        {
+          "site": "amazon.com.tr",
+          "title": "Maxi-Cosi Titan Pro i-Size ADAC'lı İsofixli Çocuk Oto Koltuğu, Authentic Grey, 9-36k g",
+          "price": 25599.2,
+          "url": "https://www.amazon.com.tr/dp/B0B4PNPZ1X",
+          "currency": "TRY",
+          "image": "https://m.media-amazon.com/images/I/61TI2NssMfL._AC_UL320_.jpg",
+          "key": "amazon:B0B4PNPZ1X",
+          "code": "tokens",
+          "reason": "baslik sorguyla ortusmuyor (2/3, eksik: mica)",
+          "near": true
+        },
+        {
+          "site": "amazon.com.tr",
+          "title": "Maxi-Cosi Emerald 360 Pro I-Size Kızaklı, Araç Dışına Çıkabilen İsofix'li 360 Dönebilir Yatabilir 0-36 kg Bebek Oto Koltuğu Authentic Black",
+          "price": 30999.2,
+          "url": "https://www.amazon.com.tr/dp/B0DVTB2N9N",
+          "currency": "TRY",
+          "image": "https://m.media-amazon.com/images/I/41Bq5pJMfRL._AC_UL320_.jpg",
+          "key": "amazon:B0DVTB2N9N",
+          "code": "tokens",
+          "reason": "baslik sorguyla ortusmuyor (2/3, eksik: mica)",
+          "near": true
+        }
+      ],
       "warnings": [
         "Bulunan ürünlerin adında sorguda olmayan \"pro\" geçiyor; farklı bir model olabilir. Doğru ürün olduğunu kontrol et."
       ],
@@ -437,10 +580,9 @@
           "kept": 36
         },
         "amazon": {
-          "ok": false,
-          "found": 0,
-          "kept": 0,
-          "note": "amazon: sayfa cok kucuk (2324 bayt) - muhtemelen engel sayfasi"
+          "ok": true,
+          "found": 16,
+          "kept": 3
         },
         "n11": {
           "ok": true,
@@ -453,10 +595,9 @@
           "kept": 3
         },
         "teknosa": {
-          "ok": false,
-          "found": 0,
-          "kept": 0,
-          "note": "teknosa: HTTP 403"
+          "ok": true,
+          "found": 20,
+          "kept": 0
         },
         "mediamarkt": {
           "ok": true,
@@ -468,19 +609,27 @@
     {
       "id": "ikea-antilop",
       "name": "ikea antilop",
-      "site": "n11.com",
-      "url": "https://www.n11.com/urun/antilop-mama-sandalyesi-tepsisi-beyaz-42x42-cm-157780939",
+      "site": "amazon.com.tr",
+      "url": "https://www.amazon.com.tr/dp/B0GV817JXF",
       "status": "ok",
-      "price": 640.0,
+      "price": 585.0,
       "currency": "TRY",
       "in_stock": true,
       "lowest": 585.0,
       "highest": 1695.0,
-      "change_percent": 9.4,
-      "points": 134,
-      "note": "18 teklif | Ikea Antılop Mama Sandalyesi Tepsisi, Beyaz, 42x42 Cm",
-      "scanned_at": "2026-12-24T13:23:27+00:00",
+      "change_percent": -8.59,
+      "points": 135,
+      "note": "19 teklif | Pamuklu Mama Sandalyesi Minderi, Doğa Hayvanları Desenli, İkea Antilop ve Benzer Modellere Uyumlu",
+      "scanned_at": "2026-12-24T22:33:07+00:00",
       "offers": [
+        {
+          "site": "amazon.com.tr",
+          "title": "Pamuklu Mama Sandalyesi Minderi, Doğa Hayvanları Desenli, İkea Antilop ve Benzer Modellere Uyumlu",
+          "price": 585.0,
+          "url": "https://www.amazon.com.tr/dp/B0GV817JXF",
+          "image": "https://m.media-amazon.com/images/I/611Snp3x6RL._AC_UL320_.jpg",
+          "key": "amazon:B0GV817JXF"
+        },
         {
           "site": "n11.com",
           "title": "Ikea Antılop Mama Sandalyesi Tepsisi, Beyaz, 42x42 Cm",
@@ -571,6 +720,14 @@
         },
         {
           "site": "hepsiburada.com",
+          "title": "IKEA  Beyaz Antilop Tepsili Mama Sandalyesi 0 - 3 Yaş İçin Kemerli ve Portatif Tasarım",
+          "price": 1593.13,
+          "url": "https://www.hepsiburada.com/ikea-unisex-beyaz-antilop-tepsili-mama-sandalyesi-pm-HBC00005L52NQ",
+          "image": "https://productimages.hepsiburada.net/s/530/222-222/110000588049682.jpg",
+          "key": "hepsiburada:HBC00005L52NQ"
+        },
+        {
+          "site": "hepsiburada.com",
           "title": "IKEA Antılop Mama Sandalyesi Beyaz 90 cm",
           "price": 1646.45,
           "url": "https://www.hepsiburada.com/antilop-mama-sandalyesi-beyaz-90-cm-pm-HBC0000ARG8X7",
@@ -580,7 +737,7 @@
         {
           "site": "hepsiburada.com",
           "title": "IKEA Antilop Beyaz Tepsili Kemerli Mama Sandalyesi 0 - 4 Yaş İçin Portatif Kullanım",
-          "price": 1652.84,
+          "price": 1672.8,
           "url": "https://www.hepsiburada.com/ikea-antilop-siyah-tepsili-kemerli-mama-sandalyesi-0-4-yas-icin-portatif-kullanim-pm-HB000007RFQG",
           "image": "https://productimages.hepsiburada.net/s/777/222-222/110001361871627.jpg",
           "key": "hepsiburada:HB000007RFQG"
@@ -592,14 +749,6 @@
           "url": "https://www.hepsiburada.com/ikea-elite-unisex-beyaz-antilop-tepsili-mama-sandalyesi-1-adet-pm-HBC00008YYQGE",
           "image": "https://productimages.hepsiburada.net/s/777/222-222/110001054921140.jpg",
           "key": "hepsiburada:HBC00008YYQGE"
-        },
-        {
-          "site": "hepsiburada.com",
-          "title": "IKEA  Beyaz Antilop Tepsili Mama Sandalyesi 0 - 3 Yaş İçin Kemerli ve Portatif Tasarım",
-          "price": 1686.94,
-          "url": "https://www.hepsiburada.com/ikea-unisex-beyaz-antilop-tepsili-mama-sandalyesi-pm-HBC00005L52NQ",
-          "image": "https://productimages.hepsiburada.net/s/530/222-222/110000588049682.jpg",
-          "key": "hepsiburada:HBC00005L52NQ"
         },
         {
           "site": "hepsiburada.com",
@@ -630,7 +779,7 @@
         {
           "site": "hepsiburada.com",
           "title": "IKEA Antilop Mama Sandalyesi Tepsisi Yükseltilmiş Kenarlarla Beyaz Renkli Kolay Temizlenebilir",
-          "price": 449.0,
+          "price": 410.84,
           "url": "https://www.hepsiburada.com/ikea-antilop-mama-sandalyesi-tepsisi-yukseltilmis-kenarlarla-beyaz-renkli-kolay-temizlenebilir-pm-HB000007RFQQ",
           "currency": "TRY",
           "image": "https://productimages.hepsiburada.net/s/6/222-222/9715963920434.jpg",
@@ -659,6 +808,42 @@
           "currency": "TRY",
           "image": "https://productimages.hepsiburada.net/s/354/222-222/110000363180985.jpg",
           "key": "hepsiburada:HBC00003P0AW6",
+          "code": "user",
+          "reason": "bu ilani 'bu urun degil' diye isaretledin",
+          "near": true
+        },
+        {
+          "site": "amazon.com.tr",
+          "title": "Pamuklu Mama Sandalyesi Minderi, Mavi Yıldızlı, İkea Antilop ve Pilsan Uyumlu",
+          "price": 585.0,
+          "url": "https://www.amazon.com.tr/dp/B0GV89Z922",
+          "currency": "TRY",
+          "image": "https://m.media-amazon.com/images/I/61BWzoNj++L._AC_UL320_.jpg",
+          "key": "amazon:B0GV89Z922",
+          "code": "user",
+          "reason": "bu ilani 'bu urun degil' diye isaretledin",
+          "near": true
+        },
+        {
+          "site": "amazon.com.tr",
+          "title": "Pamuklu Mama Sandalyesi Minderi, Yeşil Kaktüs Lama, İkea Antilop ve Pilsan Uyumlu",
+          "price": 585.0,
+          "url": "https://www.amazon.com.tr/dp/B0GV8FZY6T",
+          "currency": "TRY",
+          "image": "https://m.media-amazon.com/images/I/61Krrhw-F6L._AC_UL320_.jpg",
+          "key": "amazon:B0GV8FZY6T",
+          "code": "user",
+          "reason": "bu ilani 'bu urun degil' diye isaretledin",
+          "near": true
+        },
+        {
+          "site": "amazon.com.tr",
+          "title": "Pamuklu Mama Sandalyesi Minderi, Mavi Şirin Ayıcıklar Desenli, Lila Arka Yüz, İkea Antilop ve Pilsan Uyumlu",
+          "price": 585.0,
+          "url": "https://www.amazon.com.tr/dp/B0GV7XLSKL",
+          "currency": "TRY",
+          "image": "https://m.media-amazon.com/images/I/71f9OPw8B7L._AC_UL320_.jpg",
+          "key": "amazon:B0GV7XLSKL",
           "code": "user",
           "reason": "bu ilani 'bu urun degil' diye isaretledin",
           "near": true
@@ -712,6 +897,18 @@
           "near": true
         },
         {
+          "site": "amazon.com.tr",
+          "title": "İkea Antilop Mama Sandalyesi İçin Destek Minderi, Çift Taraflı, Doğa Yeşilli",
+          "price": 750.0,
+          "url": "https://www.amazon.com.tr/dp/B0GV8G11H7",
+          "currency": "TRY",
+          "image": "https://m.media-amazon.com/images/I/61JptXshhKL._AC_UL320_.jpg",
+          "key": "amazon:B0GV8G11H7",
+          "code": "user",
+          "reason": "bu ilani 'bu urun degil' diye isaretledin",
+          "near": true
+        },
+        {
           "site": "hepsiburada.com",
           "title": "IKEA Elite Çok Renkli Antılop Destek Minderi Kılıfı 1 Adet 0-6 Yaş İçin Geometrik Desenli",
           "price": 794.0,
@@ -719,6 +916,18 @@
           "currency": "TRY",
           "image": "https://productimages.hepsiburada.net/s/777/222-222/110001054919482.jpg",
           "key": "hepsiburada:HBC00008YYPWC",
+          "code": "user",
+          "reason": "bu ilani 'bu urun degil' diye isaretledin",
+          "near": true
+        },
+        {
+          "site": "amazon.com.tr",
+          "title": "IKEA Antilop Mama Sandalyesi Destek Minderi Kılıfı, Mavi-Beyaz Çizgili",
+          "price": 849.9,
+          "url": "https://www.amazon.com.tr/dp/B0H6MDWWVV",
+          "currency": "TRY",
+          "image": "https://m.media-amazon.com/images/I/71892hUKASL._AC_UL320_.jpg",
+          "key": "amazon:B0H6MDWWVV",
           "code": "user",
           "reason": "bu ilani 'bu urun degil' diye isaretledin",
           "near": true
@@ -768,17 +977,16 @@
           "image": "https://n11scdn.akamaized.net/a1/640/04/76/46/23/IMG-3911909693627040451.jpg",
           "key": "n11:144307064",
           "code": "outlier",
-          "reason": "diger tekliflerden cok ucuz (medyan 1110); aksesuar ya da yanlis urun olabilir",
+          "reason": "diger tekliflerden cok ucuz (medyan 1107); aksesuar ya da yanlis urun olabilir",
           "near": true
         }
       ],
       "warnings": [],
       "per_site": {
         "trendyol": {
-          "ok": false,
+          "ok": true,
           "found": 0,
-          "kept": 0,
-          "note": "trendyol: HTTP 403"
+          "kept": 0
         },
         "hepsiburada": {
           "ok": true,
@@ -786,10 +994,9 @@
           "kept": 7
         },
         "amazon": {
-          "ok": false,
-          "found": 0,
-          "kept": 0,
-          "note": "amazon: sayfa cok kucuk (2313 bayt) - muhtemelen engel sayfasi"
+          "ok": true,
+          "found": 27,
+          "kept": 1
         },
         "n11": {
           "ok": true,
@@ -802,10 +1009,9 @@
           "kept": 0
         },
         "teknosa": {
-          "ok": false,
-          "found": 0,
-          "kept": 0,
-          "note": "teknosa: HTTP 403"
+          "ok": true,
+          "found": 21,
+          "kept": 0
         },
         "mediamarkt": {
           "ok": true,
@@ -826,9 +1032,9 @@
       "lowest": 19935.11,
       "highest": 26970.0,
       "change_percent": 0.0,
-      "points": 134,
+      "points": 135,
       "note": "4 teklif | Uğur UED 6204 DTK NF R65 205 LT 6 Çekmeceli Dikey Derin Dondurucu",
-      "scanned_at": "2026-12-24T13:23:38+00:00",
+      "scanned_at": "2026-12-24T22:33:14+00:00",
       "offers": [
         {
           "site": "n11.com",
@@ -867,11 +1073,23 @@
         {
           "site": "hepsiburada.com",
           "title": "Uğur Ued 3087 Dtk R65 3 Çekmeceli 87 Litre Derin Dondurucu",
-          "price": 9776.0,
+          "price": 10298.64,
           "url": "https://www.hepsiburada.com/ugur-ued-3087-dtk-r65-3-cekmeceli-87-litre-derin-dondurucu-pm-HBC00008XB1GG",
           "currency": "TRY",
           "image": "https://productimages.hepsiburada.net/s/777/222-222/110001088936877.jpg",
           "key": "hepsiburada:HBC00008XB1GG",
+          "code": "tokens",
+          "reason": "baslik sorguyla ortusmuyor (4/5, eksik: 6)",
+          "near": true
+        },
+        {
+          "site": "teknosa.com",
+          "title": "Uğur UED 5175 DTK 175 L 5 Çekmeceli Derin Dondurucu",
+          "price": 24438.96,
+          "url": "https://www.teknosa.com/ugur-ued-5175-dtk-175-l-5-cekmeceli-derin-dondurucu-p-782190015",
+          "currency": "TRY",
+          "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/300/300/productimage/782190015/782190015_0_MC/e910fad4e3aa44f4830309d639b5742a.jpg",
+          "key": "teknosa:782190015",
           "code": "tokens",
           "reason": "baslik sorguyla ortusmuyor (4/5, eksik: 6)",
           "near": true
@@ -884,6 +1102,18 @@
           "currency": "TRY",
           "image": "https://productimages.hepsiburada.net/s/777/222-222/110001089953492.jpg",
           "key": "hepsiburada:HBC000098LWKF",
+          "code": "tokens",
+          "reason": "baslik sorguyla ortusmuyor (4/5, eksik: 6)",
+          "near": true
+        },
+        {
+          "site": "teknosa.com",
+          "title": "Uğur UED 7266 DTK 258 L 7 Çekmeceli Dikey  Derin Dondurucu",
+          "price": 33278.96,
+          "url": "https://www.teknosa.com/ugur-ued-7266-dtk-258-l-7-cekmeceli-dikey-derin-dondurucu-p-782190016",
+          "currency": "TRY",
+          "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/300/300/productimage/782190016/782190016_0_MC/fde3fb104f2b49c9b3fd306ccd4fb723.jpg",
+          "key": "teknosa:782190016",
           "code": "tokens",
           "reason": "baslik sorguyla ortusmuyor (4/5, eksik: 6)",
           "near": true
@@ -925,6 +1155,18 @@
           "near": true
         },
         {
+          "site": "teknosa.com",
+          "title": "Uğur UED 3087 DTK R65 87 L Beyaz Dikey Derin Dondurucu",
+          "price": 16638.96,
+          "url": "https://www.teknosa.com/ugur-ued-3087-dtk-r65-87-l-beyaz-dikey-derin-dondurucu-p-782190195",
+          "currency": "TRY",
+          "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/300/300/productimage/782190195/782190195_0_MC/3e4f350b2bdb4639ac0c31c24a18f971.jpg",
+          "key": "teknosa:782190195",
+          "code": "tokens",
+          "reason": "baslik sorguyla ortusmuyor (3/5, eksik: 6, cekmeceli)",
+          "near": true
+        },
+        {
           "site": "mediamarkt.com.tr",
           "title": "REGAL CD 72922 259 l Hacimli 7 E Enerji Sınıfı Bölmeli Çekmeceli Dikey Derin Dondurucu Beyaz",
           "price": 24999.0,
@@ -961,6 +1203,42 @@
           "near": true
         },
         {
+          "site": "teknosa.com",
+          "title": "Uğur UED 7238 DTK NF DGT D/S R65 238 L No Frost Dikey Derin Dondurucu",
+          "price": 34999.0,
+          "url": "https://www.teknosa.com/ugur-ued-7238-dtk-nf-dgt-ds-r65-238-l-no-frost-dikey-derin-dondurucu-p-782190094",
+          "currency": "TRY",
+          "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/300/300/productimage/782190094/782190094_0_MC/287b5c64c3f548479983df4b634aa67d.jpg",
+          "key": "teknosa:782190094",
+          "code": "tokens",
+          "reason": "baslik sorguyla ortusmuyor (3/5, eksik: 6, cekmeceli)",
+          "near": true
+        },
+        {
+          "site": "teknosa.com",
+          "title": "Uğur UED 280 D/S 227 L 3 Fonksiyonlu Derin Dondurucu",
+          "price": 36398.96,
+          "url": "https://www.teknosa.com/ugur-ued-280-ds-227-l-3-fonksiyonlu-derin-dondurucu-p-782190079",
+          "currency": "TRY",
+          "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/300/300/productimage/782190079/782190079_0_MC/a6458f57b4be497e9e6677a7dd024c57.jpg",
+          "key": "teknosa:782190079",
+          "code": "tokens",
+          "reason": "baslik sorguyla ortusmuyor (3/5, eksik: 6, cekmeceli)",
+          "near": true
+        },
+        {
+          "site": "teknosa.com",
+          "title": "Uğur UDD 365 T D/S R63 249 L Beyaz Yatay Derin Dondurucu",
+          "price": 36398.96,
+          "url": "https://www.teknosa.com/ugur-udd-365-t-ds-r63-249-l-beyaz-yatay-derin-dondurucu-p-782190197",
+          "currency": "TRY",
+          "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/300/300/productimage/782190197/782190197_0_MC/c8b455e4cd114981854f834a267b7b4a.jpg",
+          "key": "teknosa:782190197",
+          "code": "tokens",
+          "reason": "baslik sorguyla ortusmuyor (3/5, eksik: 6, cekmeceli)",
+          "near": true
+        },
+        {
           "site": "hepsiburada.com",
           "title": "Uğur Ued 7238 Dtk Nfı Dgt D/s R66 Inox Dikey Derin Dondurucu",
           "price": 36848.0,
@@ -968,6 +1246,54 @@
           "currency": "TRY",
           "image": "https://productimages.hepsiburada.net/s/777/222-222/110001203685854.jpg",
           "key": "hepsiburada:HBC0000A2HVY2",
+          "code": "tokens",
+          "reason": "baslik sorguyla ortusmuyor (3/5, eksik: 6, cekmeceli)",
+          "near": true
+        },
+        {
+          "site": "amazon.com.tr",
+          "title": "Bosch GSV33VWE0N A++ 7 Çekmeceli Derin Dondurucu",
+          "price": 37900.0,
+          "url": "https://www.amazon.com.tr/dp/B0BBD4C19N",
+          "currency": "TRY",
+          "image": "https://m.media-amazon.com/images/I/41jmRoDM8uL._AC_UL320_.jpg",
+          "key": "amazon:B0BBD4C19N",
+          "code": "tokens",
+          "reason": "baslik sorguyla ortusmuyor (3/5, eksik: ugur, 6)",
+          "near": true
+        },
+        {
+          "site": "amazon.com.tr",
+          "title": "Arçelik 2071 MB 244 LT 7 Çekmeceli Dikey Derin Dondurucu",
+          "price": 38000.0,
+          "url": "https://www.amazon.com.tr/dp/B0B8J2Y4KR",
+          "currency": "TRY",
+          "image": "https://m.media-amazon.com/images/I/21+v0fjOawL._AC_UL320_.jpg",
+          "key": "amazon:B0B8J2Y4KR",
+          "code": "tokens",
+          "reason": "baslik sorguyla ortusmuyor (3/5, eksik: ugur, 6)",
+          "near": true
+        },
+        {
+          "site": "teknosa.com",
+          "title": "Uğur UED 380 D/S 323 L Sandık Tipi Derin Dondurucu",
+          "price": 40558.96,
+          "url": "https://www.teknosa.com/ugur-ued-380-ds-323-l-sandik-tipi-derin-dondurucu-p-782190036",
+          "currency": "TRY",
+          "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/300/300/productimage/782190036/782190036_0_MC/ef400323468a43a5a3468e5bc5631403.jpg",
+          "key": "teknosa:782190036",
+          "code": "tokens",
+          "reason": "baslik sorguyla ortusmuyor (3/5, eksik: 6, cekmeceli)",
+          "near": true
+        },
+        {
+          "site": "teknosa.com",
+          "title": "Uğur UED 7238 DTK NFI DGT D/S R65 238 L Inox Dikey Derin Dondurucu",
+          "price": 42118.96,
+          "url": "https://www.teknosa.com/ugur-ued-7238-dtk-nfi-dgt-ds-r65-238-l-inox-dikey-derin-dondurucu-p-782190198",
+          "currency": "TRY",
+          "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/300/300/productimage/782190198/782190198_0_MC/46f105cb51e043c1bf88ee03b0d3956d.jpg",
+          "key": "teknosa:782190198",
           "code": "tokens",
           "reason": "baslik sorguyla ortusmuyor (3/5, eksik: 6, cekmeceli)",
           "near": true
@@ -1009,6 +1335,18 @@
           "near": true
         },
         {
+          "site": "teknosa.com",
+          "title": "Uğur UED 8274 DTK NF D/S DGT R65 274 L Beyaz Dikey Derin Dondurucu",
+          "price": 45238.96,
+          "url": "https://www.teknosa.com/ugur-ued-8274-dtk-nf-ds-dgt-r65-274-l-beyaz-dikey-derin-dondurucu-p-782190189",
+          "currency": "TRY",
+          "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/300/300/productimage/782190189/782190189_0_MC/159f0ad5c308491493aab841854d732e.jpg",
+          "key": "teknosa:782190189",
+          "code": "tokens",
+          "reason": "baslik sorguyla ortusmuyor (3/5, eksik: 6, cekmeceli)",
+          "near": true
+        },
+        {
           "site": "mediamarkt.com.tr",
           "title": "ARCELIK 2071 MNFB 7 Çekmeceli Dikey E Enerji Sınıfı 260 l Bölmeli Derin Dondurucu Beyaz",
           "price": 48740.0,
@@ -1021,37 +1359,24 @@
           "near": true
         },
         {
-          "site": "hepsiburada.com",
-          "title": "Uğur Udd 600 Bk Krom Sandık Tipi Derin Dondurucu",
-          "price": 57048.6,
-          "url": "https://www.hepsiburada.com/ugur-udd-600-bk-krom-sandik-tipi-derin-dondurucu-pm-HBC0000DZHCWH",
+          "site": "teknosa.com",
+          "title": "Uğur UDD 565 T D/S R63 416 L Beyaz Yatay Derin Dondurucu",
+          "price": 48878.96,
+          "url": "https://www.teknosa.com/ugur-udd-565-t-ds-r63-416-l-beyaz-yatay-derin-dondurucu-p-782190194",
           "currency": "TRY",
-          "image": "https://productimages.hepsiburada.net/s/777/222-222/110001647699874.jpg",
-          "key": "hepsiburada:HBC0000DZHCWH",
+          "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/300/300/productimage/782190194/782190194_0_MC/81fac7ee0b6f4621867eedb5483fd820.jpg",
+          "key": "teknosa:782190194",
           "code": "tokens",
           "reason": "baslik sorguyla ortusmuyor (3/5, eksik: 6, cekmeceli)",
-          "near": true
-        },
-        {
-          "site": "mediamarkt.com.tr",
-          "title": "ARCELIK 2175 JEB No Frost 7 Bölmeli HomeWhiz E Enerji Sınıfı Bölmeli Çekmeceli Dikey Derin Dondurucu Beyaz",
-          "price": 61310.0,
-          "url": "https://www.mediamarkt.com.tr/tr/product/_arcelik-2175-jeb-no-frost-7-bolmeli-homewhiz-e-enerji-sinifi-bolmeli-cekmeceli-dikey-derin-dondurucu-beyaz-179209153.html",
-          "currency": "TRY",
-          "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_179210366",
-          "key": "mediamarkt:179209153",
-          "code": "tokens",
-          "reason": "baslik sorguyla ortusmuyor (3/5, eksik: ugur, 6)",
           "near": true
         }
       ],
       "warnings": [],
       "per_site": {
         "trendyol": {
-          "ok": false,
+          "ok": true,
           "found": 0,
-          "kept": 0,
-          "note": "trendyol: HTTP 403"
+          "kept": 0
         },
         "hepsiburada": {
           "ok": true,
@@ -1059,10 +1384,9 @@
           "kept": 1
         },
         "amazon": {
-          "ok": false,
-          "found": 0,
-          "kept": 0,
-          "note": "amazon: sayfa cok kucuk (2461 bayt) - muhtemelen engel sayfasi"
+          "ok": true,
+          "found": 7,
+          "kept": 0
         },
         "n11": {
           "ok": true,
@@ -1075,10 +1399,9 @@
           "kept": 2
         },
         "teknosa": {
-          "ok": false,
-          "found": 0,
-          "kept": 0,
-          "note": "teknosa: HTTP 403"
+          "ok": true,
+          "found": 12,
+          "kept": 0
         },
         "mediamarkt": {
           "ok": true,
